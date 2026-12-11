@@ -24,11 +24,6 @@ spec:
       containers:
         - name: frontend
           image: jaikumarm06/frontend:1.0.0
-          envFrom:
-            - configMapRef:
-                name: frontend
-            - secretRef:
-                name: frontend
           resources:
             requests:
               cpu: "50m"
